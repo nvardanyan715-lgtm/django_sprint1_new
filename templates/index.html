@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Блогикум</title>
+</head>
+<body>
+    <h1>Лента записей</h1>
+    
+    {% for post in posts %}
+        <article>
+            <h2>{{ post.location }}</h2>
+            <p>Дата: {{ post.date }}</p>
+            <p>Категория: {{ post.category }}</p>
+            <p>{{ post.text|truncatewords:20 }}</p>
+            <a href="{% url 'blog:post_detail' post.id %}">Читать полный текст</a>
+        </article>
+        <hr>
+    {% endfor %}
+    
+    <footer>© Блогикум</footer>
+</body>
+</html>

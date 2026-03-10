@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.location }} - Блогикум</title>
+</head>
+<body>
+    <article>
+        <h2>{{ post.location }}</h2>
+        <p>Дата: {{ post.date }}</p>
+        <p>Категория: {{ post.category }}</p>
+        <p>{{ post.text|linebreaksbr }}</p>
+    </article>
+    
+    <footer>© Блогикум</footer>
+</body>
+</html>
